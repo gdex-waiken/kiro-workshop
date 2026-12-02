@@ -6,6 +6,9 @@ Find what you see in the left column. If nothing matches, type **STUCK** in the 
 
 | What you see | Fix |
 |---|---|
+| No verification code email on your first sign-in | Check Spam or Junk for mail from `no-reply@signin.aws` or `no-reply@login.awsapps.com`. Still nothing? Tell the trainer: an admin can send you a password-reset email instead |
+| The verification code doesn't work | It has expired. Ask for a new one on the same page |
+| The password is refused | At least 8 characters, with an uppercase letter, a lowercase letter, a number and a special character |
 | "There was an error signing you in" | Your seat isn't active yet. Tell the trainer |
 | The browser signs you in but Kiro stays on the sign-in screen | Check the start URL `https://sweetmag-kiro.awsapps.com/start` and the region `us-east-1`. On a company network, try a phone hotspot once to see if the network blocks it, then tell IT |
 | "No profiles available" | Your network inspects HTTPS traffic. IT needs an exception for `*.kiro.dev` |

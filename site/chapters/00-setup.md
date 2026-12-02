@@ -17,7 +17,7 @@ Type **STUCK** and the step number in the meeting chat. A helper will take you t
 
 ## Step 2 · Sign in with your organization
 
-We've already added you with your **work email**. Follow the red boxes, in number order.
+We've already added you with your **work email**. You won't get an invitation email: the first time you sign in, AWS sends you a verification code instead. Follow the red boxes, in number order.
 
 **In Kiro**, click **Sign in** (1). Your browser opens.
 
@@ -40,11 +40,23 @@ The AWS sign-in page opens. Type your **work email** (7), then **Next** (8):
 
 ![AWS sign in: username and Next](/images/setup-04-username.png){.shot .narrow}
 
-Type your **password** (9), then **Sign in** (10). No password yet, or forgot it? Click **Forgot password?**.
+What comes next depends on whether this is your first sign-in.
+
+::: tip First time only: verify your email, set a password, set up MFA
+1. AWS emails you a **verification code** from `no-reply@signin.aws` or `no-reply@login.awsapps.com`. Not there? Check Spam or Junk.
+2. Type the code on the sign-in page and click **Next**. The code expires after a short time; if it has, ask for a new one on the same page.
+3. **Set your password**: at least 8 characters, with an uppercase letter, a lowercase letter, a number and a special character (such as `!@#$%`). Type it twice and click **Set new password**.
+4. **Set up MFA**. Choose one:
+   - **Built-in authenticator** (recommended): Windows Hello (face, fingerprint or PIN) or Touch ID on a Mac. Follow the prompts, name it (for example "Work laptop"), click **Done**.
+   - **Authenticator app**: open Google Authenticator, Microsoft Authenticator or Authy on your phone, scan the QR code on screen, type the 6-digit code, and finish.
+5. If the browser asks you to allow access for Kiro, choose **Allow**, then jump to "Go back to Kiro" below.
+:::
+
+**Every time after that:** type your **password** (9), then **Sign in** (10). Forgot it? Click **Forgot password?**.
 
 ![AWS sign in: password and Sign in](/images/setup-05-password.png){.shot .narrow}
 
-Type the **six-digit code** from your authenticator app (11), then **Sign in** (12). If AWS asks you to register an MFA device first, follow its steps with the app on your phone. If the browser then asks you to allow access for Kiro, choose **Allow**.
+Then the **six-digit code** from your authenticator app (11), or your built-in authenticator, and **Sign in** (12). If the browser asks you to allow access for Kiro, choose **Allow**.
 
 ![AWS additional verification: MFA code and Sign in](/images/setup-06-mfa.png){.shot .narrow}
 
@@ -60,11 +72,7 @@ Write a haiku about good ideas.
 
 **Green when** Kiro answers. A spinner that never stops is not green.
 
-## Step 3 · Accept the invitation
-
-You'll also get an email inviting you to AWS IAM Identity Center. Open it and **accept the invitation**. It asks you to sign in first: use the same work email, password and MFA code as in Step 2.
-
-## Step 4 · Install Python, Git and aidlc
+## Step 3 · Install Python, Git and aidlc
 
 Type these in a **PowerShell** window (Windows) or **Terminal** (macOS; there, type `python3` wherever this page says `python`). Check what you already have:
 
@@ -105,7 +113,7 @@ aidlc version
 
 **Green when** it prints `aidlc 2.11.x` (2.11.4 or later).
 
-## Step 5 · Get the material
+## Step 4 · Get the material
 
 In Kiro, open a terminal (**Terminal → New Terminal**) and run:
 
@@ -129,7 +137,7 @@ python3 check_ideas.py
 
 **Green when** the last command says **Cannot reach http://127.0.0.1:8000 … Is the service running?** That's right: you build the service on the day. It proves Python and the checker work.
 
-## Step 6 · Smoke test
+## Step 5 · Smoke test
 
 1. In Kiro: **File → Open Folder** → `kiro-workshop/spec-driven`. If a **Restricted Mode** banner shows, click **Manage → Trust**.
 2. In the chat, send:
@@ -148,6 +156,8 @@ Leave Kiro's settings as they are. You'll change one setting together at 11:00, 
 
 | What you see | Fix |
 |---|---|
+| No verification code email | Check Spam or Junk for mail from `no-reply@signin.aws` or `no-reply@login.awsapps.com`. Still nothing after 5 minutes? Tell the trainer |
+| The verification code doesn't work | It has expired. Ask for a new one on the same page |
 | "There was an error signing you in" | Your seat isn't active yet. Tell the trainer |
 | The browser signs you in but Kiro stays on the sign-in screen | Check the start URL and that the region is exactly `us-east-1`. On a company network, try a phone hotspot once to see if the network blocks it |
 | "No profiles available" | Your network inspects HTTPS traffic. IT needs an exception for `*.kiro.dev` |
