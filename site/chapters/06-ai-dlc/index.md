@@ -41,5 +41,7 @@ Ask the trainer. Every stage of a finished reference run is tagged in the repo, 
 :::
 
 ::: info Sources
-*AI-Driven Development Lifecycle (AI-DLC) Method Definition*, Raja SP, AWS · AI-DLC user guide, awslabs.github.io/aidlc-workflows (scopes, interaction modes, state and audit) · measured in a reference run of this exercise with `aidlc` 2.11.4
+- *AI-Driven Development Lifecycle (AI-DLC) Method Definition*, Raja SP, AWS
+- AI-DLC user guide: [awslabs.github.io/aidlc-workflows](https://awslabs.github.io/aidlc-workflows) (scopes, interaction modes, state and audit)
+- Measured in a reference run of this exercise with `aidlc` 2.11.4
 :::

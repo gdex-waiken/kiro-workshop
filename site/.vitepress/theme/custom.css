@@ -80,5 +80,14 @@
 
 /* Full screenshots: use the whole content width, never crop or squash */
 .vp-doc img.shot.wide { width: 100%; height: auto; max-height: none; }
+/* Top bar: keep the light/dark switch and the GitHub icon visible on laptops.
+   VitePress only shows them from 1280px and hides them in the "..." menu below that,
+   which catches most Windows laptops running at 125-150% display scaling. */
+@media (min-width: 768px) {
+  .VPNav .VPNavBar .VPNavBarAppearance { display: flex; align-items: center; }
+  .VPNav .VPNavBar .VPNavBarSocialLinks { display: flex; align-items: center; }
+  .VPNav .VPNavBar .VPNavBarExtra { display: none; }
+}
+
 /* Small UI crops (a setting, a menu) keep their own size */
 .vp-doc img.ui { display: block; margin: 16px auto; max-width: 100%; border-radius: 10px; border: 1px solid var(--vp-c-divider); }

@@ -103,5 +103,7 @@ Two minutes, name optional: **[the feedback form](https://gdexgroup.sg.larksuite
 - **Read:** the AI-DLC user guide at [awslabs.github.io/aidlc-workflows](https://awslabs.github.io/aidlc-workflows/guide/01-getting-started/).
 
 ::: info Sources
-Governance: kiro.dev/docs/enterprise (settings and governance) · AWS workshop *Kiro – Getting Started*, Lab 15. AI-DLC: awslabs.github.io/aidlc-workflows.
+- Governance: [kiro.dev/docs/enterprise](https://kiro.dev/docs/enterprise) (settings and governance)
+- Governance: AWS workshop *Kiro – Getting Started*, Lab 15
+- AI-DLC: [awslabs.github.io/aidlc-workflows](https://awslabs.github.io/aidlc-workflows)
 :::

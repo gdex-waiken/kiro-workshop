@@ -109,5 +109,6 @@ Teams of 3–4, one laptop per team. Swap the Driver at each break.
 | **Scribe** | Writes down decisions **and why** |
 
 ::: info Sources
-Permission rules: AWS workshop *Kiro – Getting Started*, Labs 10 and 15. Velox Group and everyone in it are fictional.
+- Permission rules: AWS workshop *Kiro – Getting Started*, Labs 10 and 15
+- Velox Group and everyone in it are fictional.
 :::

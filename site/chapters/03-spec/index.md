@@ -107,5 +107,7 @@ A bug fix uses the same three steps, with `bugfix.md` in place of `requirements.
 Design, tasks, build and check are take-home pages: [design and tasks](./3-design-and-tasks), [build and check](./4-build-and-check), [fix errors](./5-fix-errors).
 
 ::: info Sources
-AWS workshop *Kiro – Getting Started*, Lab 12 Part 1 · kiro.dev/docs/specs · kiro.dev/docs/steering
+- AWS workshop *Kiro – Getting Started*, Lab 12 Part 1
+- [kiro.dev/docs/specs](https://kiro.dev/docs/specs)
+- [kiro.dev/docs/steering](https://kiro.dev/docs/steering)
 :::

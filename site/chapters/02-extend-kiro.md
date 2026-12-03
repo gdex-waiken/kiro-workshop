@@ -77,5 +77,12 @@ The rule is the same in every tool: **every request re-sends its context**, so m
 Start with **Auto**, which picks a model for each request. When you pick one yourself, compare multipliers: Claude Opus 5.5 is 2.0×, Claude Sonnet 5.5 1.3×, GPT-5.6 Luna 0.6× (up to 272K tokens) and Claude Haiku 5.5 0.06× (up to 100K tokens).
 
 ::: info Sources
-AWS workshop *Kiro – Getting Started*: References (configuring MCP servers, installing skills) · kiro.dev/docs/mcp/configuration · kiro.dev/docs/skills · kiro.dev/docs/hooks · kiro.dev/docs/powers · kiro.dev/docs/models/available-models · kiro.dev/docs/billing (as of 27 November 2026) · the "More agents, more tokens" run (session logs, 18 November 2026)
+- AWS workshop *Kiro – Getting Started*: References (configuring MCP servers, installing skills)
+- [kiro.dev/docs/mcp/configuration](https://kiro.dev/docs/mcp/configuration)
+- [kiro.dev/docs/skills](https://kiro.dev/docs/skills)
+- [kiro.dev/docs/hooks](https://kiro.dev/docs/hooks)
+- [kiro.dev/docs/powers](https://kiro.dev/docs/powers)
+- [kiro.dev/docs/models/available-models](https://kiro.dev/docs/models/available-models)
+- [kiro.dev/docs/billing](https://kiro.dev/docs/billing) (as of 27 November 2026)
+- The "More agents, more tokens" run (session logs, 18 November 2026)
 :::

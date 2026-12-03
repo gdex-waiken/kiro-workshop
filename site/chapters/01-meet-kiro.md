@@ -131,5 +131,19 @@ In two sentences, what can you do in this workspace, and which steering files ha
 :::
 
 ::: info Sources
-kiro.dev/docs · kiro.dev/docs/ide · kiro.dev/docs/custom-agents/built-in · kiro.dev/docs/specs/feature-specs · kiro.dev/docs/steering · kiro.dev/docs/cli · kiro.dev/docs/permissions · kiro.dev/docs/web · kiro.dev/docs/web/autonomous-mode · kiro.dev/docs/web/github · kiro.dev/docs/mobile · kiro.dev/crew · kiro.dev/docs/crew/features · kiro.dev/docs/crew/bots. Product images: kiro.dev.
+- [kiro.dev/docs](https://kiro.dev/docs)
+- [kiro.dev/docs/ide](https://kiro.dev/docs/ide)
+- [kiro.dev/docs/custom-agents/built-in](https://kiro.dev/docs/custom-agents/built-in)
+- [kiro.dev/docs/specs/feature-specs](https://kiro.dev/docs/specs/feature-specs)
+- [kiro.dev/docs/steering](https://kiro.dev/docs/steering)
+- [kiro.dev/docs/cli](https://kiro.dev/docs/cli)
+- [kiro.dev/docs/permissions](https://kiro.dev/docs/permissions)
+- [kiro.dev/docs/web](https://kiro.dev/docs/web)
+- [kiro.dev/docs/web/autonomous-mode](https://kiro.dev/docs/web/autonomous-mode)
+- [kiro.dev/docs/web/github](https://kiro.dev/docs/web/github)
+- [kiro.dev/docs/mobile](https://kiro.dev/docs/mobile)
+- [kiro.dev/crew](https://kiro.dev/crew)
+- [kiro.dev/docs/crew/features](https://kiro.dev/docs/crew/features)
+- [kiro.dev/docs/crew/bots](https://kiro.dev/docs/crew/bots)
+- Product images: [kiro.dev](https://kiro.dev)
 :::

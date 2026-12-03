@@ -47,5 +47,7 @@ They mix: AI-DLC for the feature, a quick chat for a one-line fix inside it.
 :::
 
 ::: info Sources
-*AI-Driven Development Lifecycle (AI-DLC) Method Definition*, Raja SP, AWS · AI-DLC user guide, awslabs.github.io/aidlc-workflows · kiro.dev/docs/specs
+- *AI-Driven Development Lifecycle (AI-DLC) Method Definition*, Raja SP, AWS
+- AI-DLC user guide: [awslabs.github.io/aidlc-workflows](https://awslabs.github.io/aidlc-workflows)
+- [kiro.dev/docs/specs](https://kiro.dev/docs/specs)
 :::
